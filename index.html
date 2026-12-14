@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECO-TECH | E-Waste Management Through EPR</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:#f2faf5;color:#17382b}
+header{position:sticky;top:0;z-index:10;background:white;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 3px 12px #0002;flex-wrap:wrap;gap:12px}
+.logo{font-size:24px;font-weight:bold;color:#087b46}
+.logo small{display:block;font-size:10px;color:#60776b}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{font-size:13px;text-decoration:none;color:#17382b;font-weight:bold}
+nav a:hover{color:#08a35c}
+section{padding:55px 6%}
+h2{text-align:center;font-size:30px;color:#087b46;margin-bottom:12px}
+.subtitle{text-align:center;color:#64776c;margin-bottom:30px}
+.hero{background:linear-gradient(120deg,#063f2d,#0d8050);color:white;min-height:380px;display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap;padding:65px 7%}
+.hero h1{font-size:43px;margin-bottom:15px}
+.hero h1 span{color:#68ed8e}
+.hero p{font-size:17px;line-height:1.7}
+.hero-art{font-size:100px}
+.btn{display:inline-block;background:#08a451;color:white;border:0;border-radius:7px;padding:12px 20px;margin-top:15px;text-decoration:none;cursor:pointer;font-weight:bold}
+.btn:hover{background:#056c3b}
+.white-btn{background:white;color:#087b46;margin-left:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;border-radius:13px;padding:22px;box-shadow:0 4px 15px #00000012;border:1px solid #e0eee5}
+.card h3{color:#087b46;margin:10px 0}
+.card p,.card li{font-size:14px;line-height:1.7;color:#596c61}
+.icon{font-size:38px}
+.green-bg{background:#e8f6ed}
+.stat{text-align:center;background:white;border-radius:12px;padding:23px;border:1px solid #d5eadc}
+.stat strong{display:block;font-size:34px;color:#087b46}
+.stat span{font-size:13px}
+.bar-area{background:white;padding:25px;border-radius:12px;margin-top:20px}
+.bar{height:17px;background:#e2eee6;border-radius:20px;margin:12px 0;overflow:hidden}
+.bar div{height:100%;background:#0a9a52;border-radius:20px}
+.process{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.process div{background:white;border:1px solid #d5eadc;padding:22px 15px;border-radius:12px;text-align:center;flex:1;min-width:120px}
+.process span{display:block;font-size:35px}
+.country{border-top:5px solid #0a9852}
+.flag{font-size:40px}
+.portal{text-align:center}
+.portal .icon{font-size:55px}
+.portal .btn{width:100%}
+form{background:white;padding:25px;border-radius:12px;max-width:470px;margin:20px auto;box-shadow:0 4px 15px #0001}
+label{display:block;font-weight:bold;font-size:13px;margin:12px 0}
+input,textarea,select{width:100%;padding:12px;margin-top:7px;border:1px solid #ccdcd1;border-radius:7px;font-size:14px}
+form button{width:100%}
+.hidden{display:none!important}
+.message{text-align:center;color:#087b46;font-size:13px;margin-top:10px}
+.tabs{display:flex;gap:8px}
+.tabs button{flex:1}
+.active{background:#064b32!important}
+.dashboard-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.dashboard-grid{display:grid;grid-template-columns:220px 1fr;gap:18px}
+.sidebar{background:#064b32;color:white;border-radius:12px;padding:20px}
+.sidebar p{padding:12px 0;border-bottom:1px solid #ffffff30}
+.dash-content{min-width:0}
+table{width:100%;border-collapse:collapse;background:white;margin-top:15px}
+th,td{padding:12px;border:1px solid #dce9df;text-align:left;font-size:13px}
+.table-wrap{overflow-x:auto}
+.status{color:#078b49;font-weight:bold}
+footer{background:#06432e;color:white;text-align:center;padding:35px}
+footer h2{color:white}
+footer p{margin:8px}
+@media(max-width:650px){
+header{justify-content:center}
+nav{justify-content:center;gap:10px}
+nav a{font-size:11px}
+.hero{justify-content:center;text-align:center}
+.hero h1{font-size:32px}
+.hero-art{font-size:65px}
+section{padding:40px 5%}
+.dashboard-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">♻️ ECO-TECH<small>Recycle • Reuse • Restore</small></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#statistics">Statistics</a>
+<a href="#epr">EPR</a>
+<a href="#comparison">Comparison</a>
+<a href="#recycling">Recycling</a>
+<a href="#login">Login</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- 1 HOME PAGE -->
+<section class="hero" id="home">
+<div>
+<h1>E-Waste Management<br>Through <span>EPR</span></h1>
+<p>Building a Sustainable Future Through Responsible Electronics Recycling.</p>
+<a href="#about" class="btn">Explore More →</a>
+<a href="#epr" class="btn white-btn">Learn About EPR</a>
+</div>
+<div class="hero-art">🌍 ♻️ 💻</div>
+</section>
+
+<!-- 2 ABOUT E-WASTE -->
+<section id="about">
+<h2>About E-Waste</h2>
+<p class="subtitle">Electronic Waste – A Growing Concern</p>
+<div class="grid">
+<div class="card"><div class="icon">💻</div><h3>Computers & Laptops</h3><p>Discarded computers, laptops and accessories.</p></div>
+<div class="card"><div class="icon">📱</div><h3>Mobile Phones</h3><p>Old smartphones, tablets and chargers.</p></div>
+<div class="card"><div class="icon">📺</div><h3>TV & Displays</h3><p>Old television sets and computer monitors.</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>Electronic Components</h3><p>Circuit boards, cables and electronic parts.</p></div>
+</div>
+</section>
+
+<!-- 3 GLOBAL STATISTICS -->
+<section id="statistics" class="green-bg">
+<h2>Global E-Waste Statistics</h2>
+<p class="subtitle">A Growing Global Challenge</p>
+<div class="grid">
+<div class="stat"><strong>62M</strong><span>Tonnes generated (2022)</span></div>
+<div class="stat"><strong>22.3%</strong><span>Formally recycled (2022)</span></div>
+<div class="stat"><strong>82M</strong><span>Tonnes projected by 2030</span></div>
+<div class="stat"><strong>20%</strong><span>Projected recycling share by 2030</span></div>
+</div>
+<div class="bar-area">
+<h3>E-Waste Recycling Progress</h3>
+<p>Documented formal collection and recycling: 22.3%</p>
+<div class="bar"><div style="width:22.3%"></div></div>
+<p>Remaining share: 77.7%</p>
+<div class="bar"><div style="width:77.7%;background:#9aafa3"></div></div>
+</div>
+</section>
+
+<!-- 4 EPR EXPLAINED -->
+<section id="epr">
+<h2>What is EPR?</h2>
+<p class="subtitle">Extended Producer Responsibility</p>
+<div class="card">
+<h3>Definition</h3>
+<p>EPR makes manufacturers financially and operationally responsible for managing their products at the end of their useful life.</p>
+<h3>How Does EPR Work?</h3>
+<div class="process">
+<div><span>🏭</span><b>Manufacturer</b><p>Produces electronics</p></div>
+<div><span>👤</span><b>Consumer</b><p>Uses the product</p></div>
+<div><span>🚛</span><b>Collection</b><p>Collects old products</p></div>
+<div><span>♻️</span><b>Recycling</b><p>Recovers materials</p></div>
+<div><span>🌱</span><b>Reuse</b><p>Supports circular economy</p></div>
+</div>
+</div>
+</section>
+
+<!-- 5 COUNTRY COMPARISON -->
+<section id="comparison" class="green-bg">
+<h2>EPR Models Across the World</h2>
+<p class="subtitle">Different Approaches, One Goal: Less E-Waste</p>
+<div class="grid">
+<div class="card country">
+<div class="flag">🇪🇺</div>
+<h3>European Union</h3>
+<p><b>WEEE Directive</b></p>
+<ul>
+<li>65% of average equipment placed on the market over the previous three years, or</li>
+<li>85% of WEEE generated.</li>
+<li>Collection performance varies across member states.</li>
+</ul>
+</div>
+<div class="card country">
+<div class="flag">🇮🇳</div>
+<h3>India</h3>
+<p><b>E-Waste Management Rules, 2022</b></p>
+<ul>
+<li>Effective from 1 April 2023.</li>
+<li>EPR certificates from registered recyclers.</li>
+<li>60% target rising to 80% by 2027–28.</li>
+</ul>
+</div>
+<div class="card country">
+<div class="flag">🇯🇵</div>
+<h3>Japan</h3>
+<p><b>Home Appliance Recycling Law</b></p>
+<ul>
+<li>Consumers pay collection and recycling fees.</li>
+<li>Retailers take back specified products.</li>
+<li>Small appliance law has a 20% collection target.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- 6 RECYCLING PROCESS -->
+<section id="recycling">
+<h2>E-Waste Recycling Process</h2>
+<p class="subtitle">From Waste to New Life</p>
+<div class="process">
+<div><span>🚛</span><b>1. Collection</b></div>
+<div><span>🏭</span><b>2. Transport</b></div>
+<div><span>⚙️</span><b>3. Sorting</b></div>
+<div><span>🔧</span><b>4. Dismantling</b></div>
+<div><span>♻️</span><b>5. Recovery</b></div>
+<div><span>🌱</span><b>6. Reuse</b></div>
+</div>
+</section>
+
+<!-- 7 & 8 LOGIN PORTALS -->
+<section id="login" class="green-bg">
+<h2>Choose Your Login Portal</h2>
+<p class="subtitle">Select your account type</p>
+<div class="grid">
+<div class="card portal">
+<div class="icon">🏢</div>
+<h3>Customer Login</h3>
+<p>For businesses and organizations managing bulk e-waste.</p>
+<button class="btn" onclick="openPortal('Customer')">Customer Login</button>
+</div>
+<div class="card portal">
+<div class="icon">👤</div>
+<h3>Consumer Login</h3>
+<p>For individual users requesting electronic waste pickup.</p>
+<button class="btn" onclick="openPortal('Consumer')">Consumer Login</button>
+</div>
+</div>
+</section>
+
+<!-- REGISTRATION / LOGIN -->
+<section id="authSection" class="hidden">
+<h2 id="authTitle">Login</h2>
+<p class="subtitle" id="authSubtitle"></p>
+<form id="authForm">
+<div class="tabs">
+<button type="button" class="btn active" onclick="setMode('login')">Login</button>
+<button type="button" class="btn" onclick="setMode('register')">Register</button>
+</div>
+
+<div id="nameBox" class="hidden">
+<label>Full Name</label>
+<input id="name" placeholder="Enter your name">
+</div>
+
+<div id="businessBox" class="hidden">
+<label>Organization Name</label>
+<input id="business" placeholder="Enter business name">
+</div>
+
+<label>Email Address</label>
+<input type="email" id="email" required placeholder="Enter email">
+
+<label>Password</label>
+<input type="password" id="password" minlength="6" required placeholder="Minimum 6 characters">
+
+<button type="submit" class="btn" id="authButton">Login</button>
+<p class="message" id="authMessage"></p>
+</form>
+</section>
+
+<!-- 9 USER DASHBOARD -->
+<section id="dashboard" class="green-bg hidden">
+<div class="dashboard-head">
+<div>
+<h2 id="welcome">Dashboard</h2>
+<p id="accountType"></p>
+</div>
+<button class="btn" onclick="logout()">Logout</button>
+</div>
+
+<div class="dashboard-grid">
+<div class="sidebar">
+<h3>♻️ ECO-TECH</h3>
+<p>🏠 Dashboard</p>
+<p>📋 My Requests</p>
+<p>♻️ My E-Waste</p>
+<p>📊 Reports</p>
+<p>⚙️ Settings</p>
+</div>
+
+<div class="dash-content">
+<div class="grid">
+<div class="stat"><strong id="totalRequests">0</strong>Total Requests</div>
+<div class="stat"><strong id="totalWeight">0 kg</strong>Collected E-Waste</div>
+<div class="stat"><strong id="requestStatus">New</strong>Request Status</div>
+</div>
+
+<div class="card" style="margin-top:20px">
+<h3>Submit E-Waste Collection Request</h3>
+<form id="requestForm">
+<label>Device Type</label>
+<select id="device" required>
+<option value="">Select Device</option>
+<option>Computer / Laptop</option>
+<option>Mobile Phone / Tablet</option>
+<option>TV / Monitor</option>
+<option>Printer / Peripheral</option>
+<option>Other Electronics</option>
+</select>
+
+<label>Estimated Weight (kg)</label>
+<input type="number" id="weight" min="0.1" step="0.1" required placeholder="Enter weight">
+
+<label>Pickup Address</label>
+<textarea id="address" required placeholder="Enter pickup location"></textarea>
+
+<button class="btn" type="submit">Submit Request</button>
+<p class="message" id="requestMessage"></p>
+</form>
+</div>
+
+<div class="card" style="margin-top:20px">
+<h3>Recent Activity / My Requests</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Date</th><th>Device</th><th>Weight</th><th>Address</th><th>Status</th></tr>
+</thead>
+<tbody id="requestRows"></tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- BENEFITS -->
+<section>
+<h2>Benefits of EPR</h2>
+<div class="grid">
+<div class="card"><h3>🌱 Environment</h3><p>Reduces environmental pollution.</p></div>
+<div class="card"><h3>♻️ Recycling</h3><p>Recovers useful electronic materials.</p></div>
+<div class="card"><h3>💚 Sustainability</h3><p>Supports repair, reuse and circular economy goals.</p></div>
+</div>
+</section>
+
+<!-- 10 CONTACT -->
+<section id="contact" class="green-bg">
+<h2>Get In Touch</h2>
+<p class="subtitle">Have questions? Reach out to us!</p>
+<form id="contactForm">
+<label>Name</label>
+<input required placeholder="Your name">
+<label>Email</label>
+<input type="email" required placeholder="Your email">
+<label>Message</label>
+<textarea required placeholder="Write your message"></textarea>
+<button class="btn" type="submit">Send Message</button>
+<p class="message" id="contactMessage"></p>
+</form>
+<div class="card">
+<h3>Our Mission 🌍</h3>
+<p>To reduce e-waste and promote a circular economy for a sustainable planet.</p>
+</div>
+</section>
+
+<footer>
+<h2>♻️ ECO-TECH</h2>
+<p>Reduce E-Waste. Build a Cleaner, Greener Future.</p>
+<p>Educational Project | E-Waste Management Through EPR</p>
+</footer>
+
+<script>
+let selectedPortal="";
+let mode="login";
+let currentUser=null;
+
+function getData(key){
+try{return JSON.parse(localStorage.getItem(key)||"[]")}
+catch(e){return []}
+}
+function saveData(key,data){
+localStorage.setItem(key,JSON.stringify(data));
+}
+
+function openPortal(type){
+selectedPortal=type;
+mode="login";
+document.getElementById("authTitle").innerText=type+" Login";
+document.getElementById("authSubtitle").innerText=
+type==="Customer"?"For businesses and organizations":"For individual users";
+document.getElementById("authSection").classList.remove("hidden");
+document.getElementById("dashboard").classList.add("hidden");
+setMode("login");
+document.getElementById("authForm").reset();
+document.getElementById("authSection").scrollIntoView({behavior:"smooth"});
+}
+
+function setMode(value){
+mode=value;
+document.getElementById("nameBox").classList.toggle("hidden",mode==="login");
+document.getElementById("businessBox").classList.toggle("hidden",mode==="login"||selectedPortal!=="Customer");
+document.getElementById("name").required=mode==="register";
+document.getElementById("business").required=mode==="register"&&selectedPortal==="Customer";
+document.getElementById("authButton").innerText=mode==="login"?"Login":"Register";
+document.getElementById("authMessage").innerText="";
+}
+
+document.getElementById("authForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+let email=document.getElementById("email").value.trim().toLowerCase();
+let password=document.getElementById("password").value;
+let users=getData("ecoTechUsers");
+
+if(mode==="register"){
+let name=document.getElementById("name").value.trim();
+let business=document.getElementById("business").value.trim();
+
+if(users.some(u=>u.email===email&&u.portal===selectedPortal)){
+document.getElementById("authMessage").innerText="Account already exists. Please login.";
+return;
+}
+
+users.push({name,email,password,business,portal:selectedPortal});
+saveData("ecoTechUsers",users);
+
+document.getElementById("authMessage").innerText="Registration successful! Please login.";
+setMode("login");
+document.getElementById("email").value=email;
+return;
+}
+
+let user=users.find(u=>u.email===email&&u.password===password&&u.portal===selectedPortal);
+
+if(!user){
+document.getElementById("authMessage").innerText="Invalid login. Please register first.";
+return;
+}
+
+currentUser=user;
+document.getElementById("authSection").classList.add("hidden");
+document.getElementById("dashboard").classList.remove("hidden");
+document.getElementById("welcome").innerText="Welcome, "+user.name;
+document.getElementById("accountType").innerText=user.portal+" Dashboard";
+showRequests();
+document.getElementById("dashboard").scrollIntoView({behavior:"smooth"});
+});
+
+function showRequests(){
+if(!currentUser)return;
+
+let requests=getData("ecoTechRequests").filter(r=>r.email===currentUser.email&&r.portal===currentUser.portal);
+let total=requests.reduce((sum,r)=>sum+Number(r.weight),0);
+
+document.getElementById("totalRequests").innerText=requests.length;
+document.getElementById("totalWeight").innerText=total.toFixed(1)+" kg";
+document.getElementById("requestStatus").innerText=requests.length?"Submitted":"New";
+
+let rows=document.getElementById("requestRows");
+rows.innerHTML="";
+
+if(!requests.length){
+rows.innerHTML="<tr><td colspan='5'>No collection requests yet.</td></tr>";
+return;
+}
+
+requests.slice().reverse().forEach(r=>{
+let tr=document.createElement("tr");
+[r.date,r.device,r.weight+" kg",r.address,r.status].forEach(value=>{
+let td=document.createElement("td");
+td.textContent=value;
+tr.appendChild(td);
+});
+rows.appendChild(tr);
+});
+}
+
+document.getElementById("requestForm").addEventListener("submit",function(e){
+e.preventDefault();
+if(!currentUser)return;
+
+let requests=getData("ecoTechRequests");
+
+requests.push({
+email:currentUser.email,
+portal:currentUser.portal,
+date:new Date().toLocaleDateString(),
+device:document.getElementById("device").value,
+weight:Number(document.getElementById("weight").value),
+address:document.getElementById("address").value,
+status:"Submitted"
+});
+
+saveData("ecoTechRequests",requests);
+this.reset();
+document.getElementById("requestMessage").innerText="Collection request submitted successfully!";
+showRequests();
+});
+
+function logout(){
+currentUser=null;
+document.getElementById("dashboard").classList.add("hidden");
+document.getElementById("login").scrollIntoView({behavior:"smooth"});
+}
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("contactMessage").innerText="Thank you! Your demo message has been recorded.";
+this.reset();
+});
+</script>
+</body>
+</html>
